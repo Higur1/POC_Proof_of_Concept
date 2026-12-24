@@ -1,4 +1,4 @@
-# POC_Generics — Tipos Genéricos em Java
+# POC_Generics, Tipos Genéricos em Java
 
 ## Propósito
 

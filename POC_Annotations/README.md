@@ -1,4 +1,4 @@
-# POC_Annotations — Anotações Customizadas em Java
+# POC_Annotations, Anotações Customizadas em Java
 
 ## Propósito
 

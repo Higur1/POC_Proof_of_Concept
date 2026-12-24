@@ -20,7 +20,7 @@ Demonstra o uso de objetos personalizados em coleções do tipo `Set`, com foco 
 ## SetUseFail (SetsUse, Account)
 Demonstra o impacto negativo de uma implementação incorreta do método `hashCode` ao utilizar objetos personalizados em coleções do tipo `Set`.
 - A classe `Account` representa uma conta bancária com número (`number`) e saldo (`balance`).  
-  Apesar de sobrescrever corretamente o método `equals`, a implementação de `hashCode` está propositalmente errada — utilizando `Math.random()` — o que gera um valor diferente a cada chamada, tornando impossível identificar duplicatas.
+  Apesar de sobrescrever corretamente o método `equals`, a implementação de `hashCode` está propositalmente errada, utilizando `Math.random()`, o que gera um valor diferente a cada chamada, tornando impossível identificar duplicatas.
 - A classe `SetsUse` tenta adicionar contas com os mesmos dados em um `HashSet<Account>` e verifica se elas estão presentes com `contains()`.  
   O comportamento inesperado ocorre porque o `hashCode` inconsistente impede que o `Set` reconheça corretamente objetos duplicados ou realize buscas eficazes.
 > ⚠️ Atenção: Uma má implementação de `hashCode` pode comprometer profundamente o funcionamento de coleções baseadas em hash, como `HashSet` e `HashMap`, mesmo que `equals` esteja corretamente implementado.
