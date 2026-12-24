@@ -1,4 +1,4 @@
-# POC_Threads_Concurrency — Threads e Concorrência em Java
+# POC_Threads_Concurrency, Threads e Concorrência em Java
 
 ## Propósito
 
@@ -45,4 +45,4 @@ POC_Threads_Concurrency/
 
 ## Como estudar
 
-Siga a ordem: Fundaments → Synchronized → Other Topics. Concorrência é cumulativa — não pule etapas.
+Siga a ordem: Fundaments → Synchronized → Other Topics. Concorrência é cumulativa, não pule etapas.

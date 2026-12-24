@@ -1,4 +1,4 @@
-# POC_JDBC — Java Database Connectivity
+# POC_JDBC, Java Database Connectivity
 
 ## Propósito
 
@@ -30,10 +30,10 @@ POC_JDBC/
 
 | Submódulo | Foco |
 |-----------|------|
-| `POC_JDBC_Fundaments` | `Connection`, `Statement`, `ResultSet` — operações básicas |
+| `POC_JDBC_Fundaments` | `Connection`, `Statement`, `ResultSet`, operações básicas |
 | `POC_JDBC_Metadata` | `DatabaseMetaData`, `ResultSetMetaData` |
 | `POC_JDBC_Transactions` | `commit`, `rollback`, isolamento de transações |
-| `POC_JDBC_Updates_Batch` | `addBatch`, `executeBatch` — performance em massa |
+| `POC_JDBC_Updates_Batch` | `addBatch`, `executeBatch`, performance em massa |
 | `POC_JDBC_Task_Registration` | Aplicação prática de CRUD |
 | `POC_JDBC_Framework_With_DAO` | Padrão DAO com camadas `core` e `applications` |
 
@@ -47,4 +47,4 @@ Este módulo é majoritariamente orientado a `examples/` (código funcional comp
 
 ## Como estudar
 
-Percorra os submódulos na ordem listada acima — cada um adiciona uma camada de complexidade sobre o anterior.
+Percorra os submódulos na ordem listada acima, cada um adiciona uma camada de complexidade sobre o anterior.

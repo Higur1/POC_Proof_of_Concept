@@ -1,4 +1,4 @@
-# POC_Stream_API — Stream API em Java
+# POC_Stream_API, Stream API em Java
 
 ## Propósito
 

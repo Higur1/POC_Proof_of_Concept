@@ -1,4 +1,4 @@
-# POC_Modules_Distribution — Sistema de Módulos Java (JPMS)
+# POC_Modules_Distribution, Sistema de Módulos Java (JPMS)
 
 ## Propósito
 
@@ -21,9 +21,9 @@ POC_Modules_Distribution/
 
 O projeto é dividido em três módulos interdependentes:
 
-- **`security`** — define a interface de contrato (API pública)
-- **`securityImpl`** — implementa o contrato via `ServiceLoader`
-- **`application`** — consome o serviço sem depender da implementação diretamente
+- **`security`**, define a interface de contrato (API pública)
+- **`securityImpl`**, implementa o contrato via `ServiceLoader`
+- **`application`**, consome o serviço sem depender da implementação diretamente
 
 ---
 
@@ -33,4 +33,4 @@ O projeto é dividido em três módulos interdependentes:
 2. Trace o fluxo: `application` → `security` (interface) ← `securityImpl` (impl).
 3. Observe como `ServiceLoader` desacopla interface de implementação.
 
-> Este módulo não segue o padrão `examples/exercises` — o próprio código multi-módulo é o exemplo.
+> Este módulo não segue o padrão `examples/exercises`, o próprio código multi-módulo é o exemplo.

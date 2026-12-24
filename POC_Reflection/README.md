@@ -1,4 +1,4 @@
-# POC_Reflection — Reflection API em Java
+# POC_Reflection, Reflection API em Java
 
 ## Propósito
 

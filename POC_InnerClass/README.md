@@ -1,4 +1,4 @@
-# POC_InnerClass — Classes Internas em Java
+# POC_InnerClass, Classes Internas em Java
 
 ## Propósito
 

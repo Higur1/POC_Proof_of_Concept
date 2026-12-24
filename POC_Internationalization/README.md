@@ -1,4 +1,4 @@
-# POC_Internationalization — Internacionalização em Java
+# POC_Internationalization, Internacionalização em Java
 
 ## Propósito
 

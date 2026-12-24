@@ -1,4 +1,4 @@
-# POC_DateTime — API de Data e Hora em Java
+# POC_DateTime, API de Data e Hora em Java
 
 ## Propósito
 

@@ -1,4 +1,4 @@
-# POC_IO — Entrada e Saída (I/O) em Java
+# POC_IO, Entrada e Saída (I/O) em Java
 
 ## Propósito
 
@@ -25,7 +25,7 @@ POC_IO/
 | Submódulo | Foco |
 |-----------|------|
 | `POC_Archives_and_Directory` | `Path`, `Files`, listagem e manipulação de diretórios |
-| `POC_Streams` | `InputStream`, `OutputStream`, `Reader`, `Writer` — leitura e escrita de dados |
+| `POC_Streams` | `InputStream`, `OutputStream`, `Reader`, `Writer`, leitura e escrita de dados |
 
 ---
 

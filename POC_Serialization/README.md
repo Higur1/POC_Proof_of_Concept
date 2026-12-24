@@ -1,4 +1,4 @@
-# POC_Serialization — Serialização em Java
+# POC_Serialization, Serialização em Java
 
 ## Propósito
 
@@ -25,8 +25,8 @@ POC_Serialization/
 
 | Submódulo | Foco |
 |-----------|------|
-| `POC_Native_API` | Serialização binária nativa — `Serializable`, `serialVersionUID`, `transient` |
-| `POC_Jackson_API_JSON` | Serialização JSON — mapeamento de objetos, anotações Jackson |
+| `POC_Native_API` | Serialização binária nativa, `Serializable`, `serialVersionUID`, `transient` |
+| `POC_Jackson_API_JSON` | Serialização JSON, mapeamento de objetos, anotações Jackson |
 
 ---
 
@@ -41,4 +41,4 @@ POC_Serialization/
 
 ## Como estudar
 
-Comece pela API nativa para entender o conceito. Em seguida, estude Jackson — mais relevante para aplicações modernas com REST.
+Comece pela API nativa para entender o conceito. Em seguida, estude Jackson, mais relevante para aplicações modernas com REST.

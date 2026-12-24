@@ -1,4 +1,4 @@
-# POC_Lambda — Lambdas e Programação Funcional em Java
+# POC_Lambda, Lambdas e Programação Funcional em Java
 
 ## Propósito
 

@@ -1,4 +1,4 @@
-# POC_Logging — Logging em Java
+# POC_Logging, Logging em Java
 
 ## Propósito
 

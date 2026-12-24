@@ -1,4 +1,4 @@
-# POC_SQL — SQL Aplicado
+# POC_SQL, SQL Aplicado
 
 ## Propósito
 
@@ -27,7 +27,7 @@ POC_SQL/
 |-----------|------|
 | `POC_SQL_Relational_Model` | Modelagem de tabelas, chaves primárias/estrangeiras, normalização |
 | `POC_SQL_Search` | `SELECT`, `WHERE`, `JOIN`, `GROUP BY`, `ORDER BY`, subqueries |
-| `POC_SQL_Insert_Update_Delete` | DML — inserção, atualização e remoção de registros |
+| `POC_SQL_Insert_Update_Delete` | DML, inserção, atualização e remoção de registros |
 
 ---
 

@@ -1,4 +1,4 @@
-# POC_Collections — Coleções em Java
+# POC_Collections, Coleções em Java
 
 ## Propósito
 
@@ -32,8 +32,8 @@ POC_Collections/
 |-----------|------|
 | `POC_Arrays` | Arrays primitivos e de objetos, algoritmos de ordenação |
 | `POC_Lists` | `ArrayList`, `LinkedList`, ordenação com `Comparable` e `Comparator` |
-| `POC_Maps` | `HashMap`, `LinkedHashMap`, `TreeMap` — chaves customizadas |
-| `POC_Sets` | `HashSet`, `TreeSet` — unicidade, `equals`/`hashCode` |
+| `POC_Maps` | `HashMap`, `LinkedHashMap`, `TreeMap`, chaves customizadas |
+| `POC_Sets` | `HashSet`, `TreeSet`, unicidade, `equals`/`hashCode` |
 
 ---
 
