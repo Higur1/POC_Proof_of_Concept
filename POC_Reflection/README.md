@@ -9,12 +9,21 @@ Estudo da Reflection API para inspeção e manipulação de classes, campos e m�
 ## Estrutura
 
 ```
-readmes/
+POC_Reflection/
 ├── examples/       # Inspeção de objetos, campos e métodos
 └── exercises/
--e     ├── InspectingGetters/
+    ├── InspectingGetters/
     └── ObjecToStringUsingReflection/
 ```
+
+---
+
+## Pastas
+
+| Pasta | Foco |
+|---|---|
+| [examples](examples) | Inspeção de objetos, campos e métodos, com as subpastas `injection`, `reflectionAttribute` e `reflectionObject` |
+| [exercises](exercises) | Problemas com solução completa, um por pasta |
 
 ---
 

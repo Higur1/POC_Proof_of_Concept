@@ -27,9 +27,9 @@ POC_Stream_API/
 
 | Submódulo | Foco |
 |-----------|------|
-| `POC_Fundaments` | Criação de streams, `stream()`, `of()`, `generate()`, `iterate()` |
-| `POC_Intermediate_Operations` | `filter`, `map`, `flatMap`, `sorted`, `distinct`, `limit`, `peek` |
-| `POC_Terminal_Operations` | `collect`, `reduce`, `count`, `findFirst`, `anyMatch`, `Collectors` |
+| [POC_Fundaments](POC_Fundaments) | Criação de streams, `stream()`, `of()`, `generate()`, `iterate()` |
+| [POC_Intermediate_Operations](POC_Intermediate_Operations) | `filter`, `map`, `flatMap`, `sorted`, `distinct`, `limit`, `peek` |
+| [POC_Terminal_Operations](POC_Terminal_Operations) | `collect`, `reduce`, `count`, `findFirst`, `anyMatch`, `Collectors` |
 
 ---
 

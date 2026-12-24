@@ -4,8 +4,6 @@
 
 Estudo de programação concorrente em Java: criação e ciclo de vida de threads, sincronização, problemas clássicos de concorrência e recursos do `java.util.concurrent`.
 
----
-
 ## Estrutura
 
 ```
@@ -22,27 +20,21 @@ POC_Threads_Concurrency/
     └── examples/
 ```
 
----
-
 ## Submódulos
 
 | Submódulo | Foco |
-|-----------|------|
-| `POC_Thread_Fundaments` | `Thread`, `Runnable`, `Callable`, `Future`, estados do ciclo de vida |
-| `POC_Synchronized` | `synchronized`, `wait`/`notify`, `Lock`, problemas de race condition |
-| `POC_Other_Topics_Thread` | `ExecutorService`, `ThreadPool`, `CompletableFuture` e outros |
-
----
+|---|---|
+| [POC_Thread_Fundaments](POC_Thread_Fundaments) | Criação de threads com `Thread` e `Runnable`, `join` e contador compartilhado sem sincronização |
+| [POC_Synchronized](POC_Synchronized) | `synchronized`, `wait`/`notify`, locks, semáforos, `ExecutorService`, `Callable` e `Future` |
+| [POC_Other_Topics_Thread](POC_Other_Topics_Thread) | Thread daemon, `interrupt`, nome, prioridade, `yield` e `volatile` |
 
 ## Examples vs Exercises
 
 | | `examples/` | `exercises/` |
-|-|-------------|--------------|
+|---|---|---|
 | **O quê** | Padrões clássicos de concorrência implementados | Problemas que exigem sincronização correta |
 | **Como usar** | Analisar a coordenação entre threads | Identificar e resolver race conditions |
 
----
-
 ## Como estudar
 
-Siga a ordem: Fundaments → Synchronized → Other Topics. Concorrência é cumulativa, não pule etapas.
+Siga a ordem: Fundaments, depois Synchronized, depois Other Topics. Concorrência é cumulativa, não pule etapas.

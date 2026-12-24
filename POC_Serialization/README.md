@@ -25,8 +25,8 @@ POC_Serialization/
 
 | Submódulo | Foco |
 |-----------|------|
-| `POC_Native_API` | Serialização binária nativa, `Serializable`, `serialVersionUID`, `transient` |
-| `POC_Jackson_API_JSON` | Serialização JSON, mapeamento de objetos, anotações Jackson |
+| [POC_Native_API](POC_Native_API) | Serialização binária nativa, `Serializable`, `serialVersionUID`, `transient` |
+| [POC_Jackson_API_JSON](POC_Jackson_API_JSON) | Serialização JSON, mapeamento de objetos, anotações Jackson |
 
 ---
 
