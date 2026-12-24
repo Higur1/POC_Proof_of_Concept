@@ -1,50 +1,37 @@
-# POC — Java Study Repository
+# POC, Java Study Repository
 
-Repositório de estudos Java organizado em módulos temáticos. Cada módulo cobre um tópico específico da linguagem, com exemplos comentados e exercícios práticos.
+English | [Português](README.pt-BR.md)
 
-> **Contexto:** Referência pessoal de estudo. Não é uma biblioteca de produção.
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 
----
+Java study repository organized in thematic modules. Each module covers a specific topic of the language, with commented examples and practical exercises.
 
-## Módulos
+> Personal study reference. It is not a production library.
 
-| Módulo | Tópico |
-|--------|--------|
-| `POC_Annotations` | Anotações customizadas e Reflection |
+## Modules
+
+| Module | Topic |
+|---|---|
+| `POC_Annotations` | Custom annotations and Reflection |
 | `POC_Collections` | Arrays, Lists, Maps, Sets |
-| `POC_DateTime` | API de datas moderna e legada |
-| `POC_Generics` | Tipos genéricos e bounded wildcards |
-| `POC_IO` | Arquivos, diretórios e streams de I/O |
-| `POC_InnerClass` | Classes internas (regular, anônima, local, estática) |
-| `POC_Internationalization` | Locale, formatação e i18n |
-| `POC_JDBC` | Conexão com banco de dados via JDBC |
-| `POC_Lambda` | Lambdas, functional interfaces e Optional |
-| `POC_Logging` | Log4j/SLF4J — configuração e appenders |
-| `POC_Modules_Distribution` | Sistema de módulos Java (JPMS) |
-| `POC_Reflection` | Reflection API — inspeção e manipulação de objetos |
-| `POC_SQL` | SQL: consultas, DML e modelo relacional |
-| `POC_Serialization` | Serialização nativa e Jackson (JSON) |
-| `POC_Stream_API` | Stream API — operações intermediárias e terminais |
-| `POC_Threads_Concurrency` | Threads, sincronização e concorrência |
+| `POC_DateTime` | Modern and legacy date APIs |
+| `POC_Generics` | Generic types and bounded wildcards |
+| `POC_IO` | Files, directories and I/O streams |
+| `POC_InnerClass` | Inner classes, regular, anonymous, local and static |
+| `POC_Internationalization` | Locale, formatting and i18n |
+| `POC_JDBC` | Database connection with JDBC |
+| `POC_Lambda` | Lambdas, functional interfaces and Optional |
+| `POC_Logging` | Log4j and SLF4J, configuration and appenders |
+| `POC_Modules_Distribution` | Java module system, JPMS |
+| `POC_Reflection` | Reflection API, object inspection and manipulation |
+| `POC_SQL` | SQL, queries, DML and the relational model |
+| `POC_Serialization` | Native serialization and Jackson, JSON |
+| `POC_Stream_API` | Stream API, intermediate and terminal operations |
+| `POC_Threads_Concurrency` | Threads, synchronization and concurrency |
 
----
+## Author
 
-## Estrutura padrão
+**Higor Amaral Hungria**, backend developer focused on Java and Spring Boot, also working with TypeScript and Node.js.
 
-```
-POC_<Módulo>/
-├── examples/       # Código demonstrativo, com comentários explicativos
-└── exercises/      # Problemas resolvidos — aplicação dos conceitos
-    └── <NomeExercicio>/
-```
-
-Módulos maiores possuem **submódulos** que seguem o mesmo padrão internamente.
-
----
-
-## Como navegar
-
-1. Escolha um módulo pelo tópico de interesse.
-2. Leia `examples/` para entender o conceito.
-3. Consulte `exercises/` para ver aplicações práticas.
-4. Módulos com submódulos têm seus próprios READMEs.
+- GitHub: [github.com/Higur1](https://github.com/Higur1)
+- LinkedIn: [linkedin.com/in/higorhungria](https://www.linkedin.com/in/higorhungria)
